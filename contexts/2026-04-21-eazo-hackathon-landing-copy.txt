@@ -1,0 +1,774 @@
+=================================================================
+EAZO Global Hackathon 2026
+活动页完整文案 V2 · 中文版 + 英文版
+=================================================================
+
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+中文版
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+【数字条 / Hero Stats】
+
+1000位 Creator　全球集结
+$300,000　全球奖池
+四大城市　线下 + 线上同步
+60秒　从想法到上线
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.01 / HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+主标题
+Imagine
+Intelligence
+for Everyone.
+
+副标题
+让超级智能，
+属于每一个人
+
+正文
+2026年5月23日，洛杉矶 · 纽约 · 上海 · 伦敦，全球同步。
+线上线下同时参与，1000位 Creator 用 Eazo 向世界证明这件事是真的。
+
+按钮
+立即报名 →
+了解更多 →
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.02 / ABOUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标签
+EAZO Global Hackathon 2026
+
+标题
+这不只是
+黑客松
+
+正文
+「为什么有想法的人，需要先学会写代码，
+才能让 AI 真正成为自己生活的一部分？」
+
+四十年前，乔布斯问了一个问题——
+为什么有创意的人，需要先变成工程师才能创造？
+
+今天，我们在问同一个问题。
+答案是：不需要。从来都不需要。
+
+AI 把那道门打开了。Eazo 把它变成了任何人都能推开的那扇。
+
+Eazo 把构建、部署、分发三件事压缩成了一件事。
+你的想法，60秒变成真实上线的产品。
+
+这场活动，是第一批 Creator 向世界证明这件事的现场。
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.03 / FOUR CITIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标题
+时间 & 地点
+
+日期
+2026年5月23日（星期六）
+
+活动形式
+Day 1 · 线下　产品发布 + 黑客松开发
+Day 2 · 线上　全球公众投票 + 24:00公布结果
+
+四大赛场
+
+🇺🇸 美国美西
+Los Angeles · 洛杉矶
+核心主场
+
+🇺🇸 美国美东
+New York · 纽约
+核心主场
+
+🇨🇳 中国上海
+Shanghai · 上海
+亚洲赛场
+
+🇬🇧 欧洲英国
+London · 伦敦
+欧洲赛场
+
+线上参赛
+无法到场？
+全球线上同步参与，可参评全球奖、特别奖、增长奖
+
+注
+四大赛场同步线下举办，以美国东部时间（ET）为基准统一启动
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.04 / THE TRACK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标签
+唯一赛道
+
+标题
+Eazo
+Creator
+赛道
+
+正文
+使用 Eazo Creator，构建一个生产级 AI 应用。
+不需要写代码。不需要配置服务器。不需要懂部署。
+
+你描述你的想法——
+Eazo Creator 生成生产级 UI，前后端一站式部署，自动发布到 Eazo 社区。
+
+作品发布后，全球用户实时投票。
+你的第一批真实用户，已经在等了。
+
+三个亮点
+生产级 UI，无需二次修改
+前后端一站式部署
+自动发布到 Eazo 社区
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.05 / 参赛规则
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标签
+HOW TO JOIN
+参赛规则
+
+规则列表
+1–3 人，上限3人
+
+全球开发者、高校学生、创业团队均可参与，无国籍限制
+
+须使用 Eazo Creator 进行构建
+
+线下参赛
+在四大赛场之一线下参与 Day 1，享全部奖项资格
+
+线上参赛
+无法到场者可全程线上参与
+可参评全球奖、特别奖、增长奖
+
+Day 1 活动日内，24:00 前完成作品提交
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.06 / THE PRIZE POOL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+大标题
+$300,000
+
+副标题
+Total Prize Pool · 为每一个 Creator 而设的奖项
+
+
+— 排名奖 —
+
+全球冠军　　　 1队　　$100,000
+全球亚军　　　 2队　　$30,000 / 队
+全球季军　　　 3队　　$12,000 / 队
+第四名　　　   3队　　$8,000 / 队
+第五名　　　   3队　　$4,000 / 队
+
+
+— 多维特别奖（每项 $8,000）—
+
+最佳创意奖
+最佳技术实现奖
+最具商业价值奖
+最快用户增长奖
+最佳设计/UI 奖
+最佳用户体验奖
+
+
+— 学生奖 —
+
+最佳学生团队 × 2队　$5,000 / 队
+（学生团队超30支时启动）
+
+
+— 完赛礼遇 —
+所有完整提交作品的团队均可获得
+
+定制限定版 Eazo 礼盒
+Eazo Creator 1年专业版使用权
+官方认证开发者徽章（GitHub / LinkedIn 可展示）
+
+
+— 附加权益 —
+
+全球冠军 + 最具商业价值奖
+获得 VC 评审 1v1 Pitch 机会
+
+全球媒体曝光
+活动官方渠道对获奖作品进行专题报道
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.07 / 持续激励计划
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标签
+AFTER THE GAME
+赛后持续激励
+
+标题
+活动结束，
+才是真正的开始
+
+正文
+你的作品在 Eazo 社区上线的那一刻，才是真正的开始。
+
+只要在 Eazo 上传作品，自动纳入赛后持续激励计划。
+活动结束后 1–3 个月，每月滚动评选 TOP 5。
+
+综合评分三个维度（各占1/3）
+拉新增长　当月新增用户数
+用户留存　次月留存比例
+社区活跃　评论 / 点赞 / 分享综合数据
+
+
+每月奖励
+
+第1名　$3,000
+　　　 + Eazo 社区首页置顶（1个月）
+　　　 + 官方社媒专题报道（中英文各一篇）
+
+第2名　$2,000
+　　　 + Eazo 社区首页置顶（1个月）
+　　　 + 官方社媒专题报道（中英文各一篇）
+
+第3名　$1,500
+　　　 + Eazo 社区首页置顶（1个月）
+　　　 + 官方社媒专题报道（中英文各一篇）
+
+第4名　$1,000
+　　　 + 官方社媒报道
+
+第5名　$500
+　　　 + 官方社媒报道
+
+注
+每月奖池 $8,000，持续3个月
+独立于主奖池 $300,000 之外
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.08 / THE JURY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标签
+THE JURY
+评审专家团
+
+标题
+7位行业
+顶级评审
+
+构成
+顶级 VC 投资人　× 3
+Coding Agent 权威专家　× 1
+Design Agent 权威专家　× 1
+AI 行业创始人　× 2
+
+评分权重
+专家评审　60%
+全球公众线上投票　40%
+
+注
+评审专家阵容将于 5月1日 正式公布，敬请期待
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.09 / TIMETABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标题
+活动日程
+
+Day 1　5月23日 · 线下 + 线上
+In-Person + Online · ET
+
+09:00　　Eazo 三款产品全球同步首发（≤60分钟）
+10:00　　媒体专访时段
+10:30　　黑客松正式开始，线上线下同步
+12:00　　午餐
+13:00　　开发时段启动
+13:00–14:00　下午圆桌论坛（行业嘉宾对话）
+18:30　　Mentor 答疑 Office Hour
+24:00　　作品提交截止 → 立即开启全球拉新
+
+Day 2　5月24日 · 全程线上
+Online · Global
+
+00:00　　全球投票通道开启
+09:00–21:00　评审专家在线打分
+21:00　　投票截止，数据锁定
+24:00　　全球同步公布获奖结果
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.10 / MANIFESTO · Creator 召唤
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标签
+Creator 召唤
+
+标题
+你身边一定
+有这种人
+
+01　那个二十岁的人，有整个世界的想象力，但还没有工具。
+
+02　那个上班路上突然想到一个绝妙解法、到公司就忘了的人。
+
+03　那个妈妈，想为自己的孩子做一个专属的东西，但她不会写代码。
+
+04　那个在饭桌上，永远有绝妙想法的朋友。每次所有人都说「这个真的可以」，然后饭局结束，想法散了。
+
+结尾
+他们不缺想法。不缺创意。不缺想象力。
+他们缺的，只是那道门。
+
+这种人，有一个名字。
+
+Creator。
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CTA 区块
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+标题
+立即报名
+
+正文
+全球仅限 1000 位 Creator。
+填写报名表，选择你所在的城市或选择线上参与，
+加入 2026 年最重要的 Creator 现场。
+
+按钮
+立即报名 · Apply Now →
+English Version →
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOOTER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+活动信息
+2026年5月23日
+洛杉矶 · 纽约 · 上海 · 伦敦
+
+主办方
+ASI X Inc.
+
+Hashtag
+#ImagineIntelligence
+#超级智能属于每个人
+
+联系方式
+[待填入]
+eazo.ai
+
+© 2026 ASI X Inc. · All rights reserved · Made in San Francisco
+
+
+
+
+=================================================================
+ENGLISH VERSION
+=================================================================
+
+
+【Hero Stats】
+
+1,000 Creators　Worldwide
+$300,000　Prize Pool
+4 Cities　In-Person + Online
+60 Seconds　From idea to live product
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.01 / HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Headline
+Imagine
+Intelligence
+for Everyone.
+
+Subheadline
+The moment superintelligence became everyone's.
+
+Body
+May 23, 2026. Los Angeles · New York · Shanghai · London.
+In-person and online, worldwide.
+1,000 Creators proving to the world that this is real.
+
+CTA
+Apply Now →
+Learn More →
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.02 / ABOUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Label
+EAZO Global Hackathon 2026
+
+Headline
+This isn't just
+a hackathon.
+
+Body
+"Why does someone with an idea need to learn to code
+before AI can truly become part of their life?"
+
+Forty years ago, Steve Jobs asked a question —
+Why would a creative person need to become an engineer just to use a tool?
+
+Today, we're asking the same question.
+The answer is: they don't. They never did.
+
+AI opened the door. Eazo made it one anyone can walk through.
+
+Eazo compresses build, deploy, and distribute
+into one single action.
+Your idea becomes a live, production-quality product in 60 seconds.
+
+This event is where the first Creators prove it to the world.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.03 / FOUR CITIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Headline
+When & Where
+
+Date
+Saturday, May 23, 2026
+
+Format
+Day 1 · In-Person　Product launch + Hackathon
+Day 2 · Online　Global public vote + Results at midnight
+
+Venues
+
+🇺🇸 West Coast, USA
+Los Angeles
+Core Venue
+
+🇺🇸 East Coast, USA
+New York
+Core Venue
+
+🇨🇳 China
+Shanghai
+Asia Venue
+
+🇬🇧 Europe
+London, UK
+Europe Venue
+
+Online Participation
+Can't make it in person?
+Join online from anywhere in the world.
+Eligible for Global Awards, Special Awards, and Growth Awards.
+
+Note
+All four venues launch simultaneously, synchronized to US Eastern Time (ET).
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.04 / THE TRACK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Label
+Single Track
+
+Headline
+The Eazo Creator Track
+
+Body
+Use Eazo Creator to build a production-ready AI application.
+No coding required. No server setup. No deployment headaches.
+
+You describe your idea —
+Eazo Creator generates production-quality UI,
+handles full-stack deployment,
+and publishes directly to the Eazo community.
+
+Once live, the global community votes in real time.
+Your first real users are already waiting.
+
+Pills
+Production-quality UI, zero revisions needed
+Full-stack, one-click deployment
+Auto-published to Eazo community
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.05 / THE RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Label
+HOW TO JOIN
+The Rules
+
+Rules
+1 to 3 people per team — max 3
+
+Open to developers, students, and startup teams worldwide.
+No restrictions on nationality.
+
+Must build using Eazo Creator.
+
+In-Person
+Participate at one of the four venues on Day 1.
+Eligible for all awards.
+
+Online
+Remote participants worldwide.
+Eligible for Global Awards, Special Awards, and Growth Awards.
+
+Submit your project by midnight (24:00) on Day 1.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.06 / THE PRIZE POOL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Big Number
+$300,000
+
+Subtitle
+Total Prize Pool · Built for every Creator.
+
+
+— Ranking Awards —
+
+Global Champion　　 1 team　　$100,000
+Global Runner-Up　　2 teams　　$30,000 / team
+Global Third Place　 3 teams　　$12,000 / team
+4th Place　　　　　 3 teams　　$8,000 / team
+5th Place　　　　　 3 teams　　$4,000 / team
+
+
+— Special Awards ($8,000 each) —
+
+Best Creative Award
+Best Technical Award
+Most Commercial Value Award
+Fastest User Growth Award
+Best Design / UI Award
+Best User Experience Award
+
+
+— Student Award —
+
+Best Student Team × 2 teams　$5,000 / team
+(Activated when 30+ student teams register)
+
+
+— Completion Rewards —
+Every team that submits a completed project receives:
+
+Limited-edition Eazo gift box
+Eazo Creator 1-year Pro access
+Official Eazo Certified Creator badge (GitHub / LinkedIn)
+
+
+— Additional Perks —
+
+Global Champion + Most Commercial Value Award
+Direct 1v1 Pitch opportunity with VC judges
+
+Global Media Coverage
+Featured coverage across official Eazo channels
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.07 / SUSTAINED INCENTIVE PLAN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Label
+AFTER THE GAME
+Sustained Incentive Plan
+
+Headline
+The event ends.
+The journey doesn't.
+
+Body
+The moment your project goes live on the Eazo community
+is when the real work begins.
+
+Every team that uploads a project to Eazo
+is automatically enrolled in the post-event incentive program.
+For 1–3 months after the event, a monthly TOP 5 is selected.
+
+Scoring (equal weight across three dimensions)
+User Growth　New users acquired that month
+Retention　　Month-over-month user retention rate
+Community　　Engagement score (comments / likes / shares)
+
+
+Monthly Rewards
+
+1st Place　$3,000
+　　　　　 + Eazo community homepage feature (1 month)
+　　　　　 + Official social media spotlight (EN + CN)
+
+2nd Place　$2,000
+　　　　　 + Eazo community homepage feature (1 month)
+　　　　　 + Official social media spotlight (EN + CN)
+
+3rd Place　$1,500
+　　　　　 + Eazo community homepage feature (1 month)
+　　　　　 + Official social media spotlight (EN + CN)
+
+4th Place　$1,000
+　　　　　 + Official social media coverage
+
+5th Place　$500
+　　　　　 + Official social media coverage
+
+Note
+Monthly pool: $8,000 · Runs for 3 months
+Independent of the main $300,000 prize pool.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.08 / THE JURY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Label
+THE JURY
+
+Headline
+7 of the best minds
+in AI.
+
+Composition
+Top-tier VC investors　× 3
+Coding Agent authority　× 1
+Design Agent authority　× 1
+AI industry founders　　× 2
+
+Scoring
+Expert judging　60%
+Global public vote　40%
+
+Note
+Full judge lineup announced May 1. Stay tuned.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.09 / TIMETABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Headline
+Schedule
+
+Day 1　May 23 · In-Person + Online
+ET (Eastern Time)
+
+9:00 AM　　 Eazo product launch — 3 products, 1 hour
+10:00 AM　　Media interview sessions
+10:30 AM　　Hackathon begins — online + in-person, synchronized
+12:00 PM　　Lunch
+1:00 PM　　 Build time begins
+1:00–2:00 PM　Afternoon roundtable — industry guest conversations
+6:30 PM　　 Mentor Office Hour
+12:00 AM　　Submission deadline → Global user growth begins immediately
+
+Day 2　May 24 · Online Only
+Global
+
+12:00 AM　　Global voting opens
+9:00 AM–9:00 PM　Expert judges review and score
+9:00 PM　　 Voting closes, data locked
+12:00 AM　　Winners announced worldwide
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CH.10 / MANIFESTO · The Calling
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Label
+THE CALLING
+
+Headline
+You know someone
+like this.
+
+01　A 20-year-old with a world of ideas — and nothing to build with yet.
+
+02　The person who has a breakthrough idea on their commute and loses it before they reach their desk.
+
+03　A mom who wants to make something made exactly for her kid — but doesn't know how to code.
+
+04　The friend at every dinner with a million-dollar idea. Everyone says "that's it." The night ends. The idea doesn't survive.
+
+Closing
+They don't lack ideas.
+They don't lack creativity.
+They don't lack imagination.
+
+The only thing they've ever lacked is the door.
+
+These people have a name.
+
+Creator.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CTA SECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Headline
+Apply Now
+
+Body
+Only 1,000 Creator spots available worldwide.
+Choose your city — or join online from anywhere in the world.
+Be part of the most important Creator moment of 2026.
+
+Button
+Apply Now · 立即报名 →
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOOTER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Event
+May 23, 2026
+Los Angeles · New York · Shanghai · London
+
+Organizer
+ASI X Inc.
+
+Hashtag
+#ImagineIntelligence
+
+Contact
+[to be filled]
+eazo.ai
+
+© 2026 ASI X Inc. · All rights reserved · Made in San Francisco
